@@ -1,5 +1,5 @@
 # Current progress
-_Posted 7th August 2020_
+_Updated 28th August 2020_
 
 ## As of the latest release, 1.2.0
 The software works! There is now also the ability to update a previous installation to the latest postage rates from royal mail.
@@ -9,5 +9,5 @@ The software works! There is now also the ability to update a previous installat
 
 ## Work since the last release.
 
-* I will next be working on the ability to export data to a csv file.
-* I would like to bring in the login system from another of my projects called pineappleaccesscontrol.
+* I am currently working on the ability to export data to a csv file, this is implemented, I would like to expand on it though and look at pdf exports too.
+* I have brought in the login system from another of my projects called pineappleaccesscontrol.

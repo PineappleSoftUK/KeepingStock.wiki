@@ -1,3 +1,5 @@
+NOTE: This refers to the latest tagged release and not the files in the main branch, this page will be updated soon
+
 ## Installation
 
 1. Copy/upload all files onto a web server, or your local web server's directory.
